@@ -1,9 +1,6 @@
 # Call of Duty World League Championship Dashboard
 
-AI5175 – Data Science Frameworks & Application Development  
-Group Project by:
-Imran Fazal (1565117)
-Farhan Fazal (1565708)
+Farhan Fazal 
 
 ## Project Summary
 
