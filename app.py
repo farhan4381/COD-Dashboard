@@ -68,4 +68,4 @@ with col_right:
     st.caption("Key effects: K/D (+1.98), Mode (-0.83), Weapon Choice (+0.04).")
 
 st.markdown("---")
-st.caption("Imran Fazal, Farhan Fazal | AI5175 | Dataset: Kaggle CoD World League 2017-2019")
+st.caption("Farhan Fazal | AI5175 | Dataset: Kaggle CoD World League 2017-2019")
